@@ -30,11 +30,11 @@ const roles = [
     company: "Bibliotheca (3M)",
     descriptor: "Systems integrator",
     department: "Corporate Technology & Digital Department",
-    period: "May 2011 – Present",
+    category: "Product & technology leadership",
     positions: [
-      "Product & Technology Manager & Agile Project Manager · Oct 2016 – Present",
-      "Cloud Operations Manager & QA Manager · Nov 2015 – Oct 2016",
-      "Software Development & QA Manager · May 2011 – Nov 2015",
+      "Product & Technology Manager & Agile Project Manager",
+      "Cloud Operations Manager & QA Manager",
+      "Software Development & QA Manager",
     ],
     highlights: [
       "Direct man-management responsibility for 20+ permanent and contract developers, engineers, testers, team leaders, project managers and architects across different countries. Delivered B2B and B2C solutions for Marks and Spencer, BT, NHS, Tesco, Gist, Aldi, Honda, universities, schools and county councils.",
@@ -63,10 +63,10 @@ const roles = [
     company: "Intellident (Linpac)",
     descriptor: "RFID / IoT systems integrator, project management & consultancy",
     department: "Retail Supply Chain Department",
-    period: "Sept 2003 – May 2011",
+    category: "RFID, IoT & supply chain",
     positions: [
-      "Software Development & Test Manager · June 2007 – May 2011",
-      "Senior Projects Manager · Sept 2003 – June 2007",
+      "Software Development & Test Manager",
+      "Senior Projects Manager",
     ],
     highlights: [
       "Customer-facing role working with senior managers reporting directly to board level for clients including British Telecom and Marks and Spencer.",
@@ -82,7 +82,7 @@ const roles = [
     company: "Celestica (ICL/Fujitsu)",
     descriptor: "Electronics manufacturing services",
     department: "Corporate Technology Department",
-    period: "Sept 1999 – Sept 2003",
+    category: "Business systems & technology",
     positions: [
       "Business Systems Analyst, Software / IT Project Manager & Intranet / Web Developer",
     ],
@@ -98,7 +98,7 @@ const roles = [
     company: "NNC (GEC Marconi & BNFL)",
     descriptor: "Nuclear consultancy & project management",
     department: "International Fusion and Irradiated Fuel Route departments",
-    period: "Sept 1998 – Sept 1999",
+    category: "Project consultancy",
     positions: ["Graduate Consultant"],
     highlights: [
       "Worked as a project manager on a range of nuclear engineering projects.",
@@ -111,17 +111,17 @@ const education = [
     school: "Manchester Metropolitan University",
     note: "AMBA accreditation",
     qualification: "MBA",
-    detail: "2004 · Studied part-time while working full-time.",
+    detail: "Studied part-time while working full-time.",
   },
   {
     school: "Loughborough University",
     qualification: "Computer Integrated Manufacturing MSc",
-    detail: "Distinction, 2001 · Studied part-time while working full-time.",
+    detail: "Distinction · Studied part-time while working full-time.",
   },
   {
     school: "UMIST / Manchester University",
     qualification: "Mechanical Engineering BEng (Hons)",
-    detail: "2:1, 1998.",
+    detail: "2:1.",
   },
   {
     school: "Calday Grange Grammar School",
@@ -135,13 +135,13 @@ const certifications = [
   "Professional Scrum Master",
   "PRINCE2 Project Management Foundation & Practitioner",
   "Microsoft Certified Professional / Microsoft Specialist — Programming in HTML5 with JavaScript and CSS3",
-  "Microsoft Certified Professional — Querying Microsoft SQL Server 2012 / 2014",
+  "Microsoft Certified Professional — Querying Microsoft SQL Server",
   "ISTQB / ISQI Certified Software Test Manager — Advanced Level",
   "ISTQB / ISQI Certified Agile Software Tester",
   "ISTQB / ISEB BCS Certified Tester",
   "ASQ Certified Six Sigma Black Belt",
   "Microsoft Technology Associate — Security Fundamentals",
-  "Microsoft Technology Associate — Windows Server 2008 Administration",
+  "Microsoft Technology Associate — Windows Server Administration",
   "Linux Foundation — Introduction to Linux",
   "IMechE Chartered Engineer",
 ];
@@ -225,7 +225,7 @@ function App() {
       <footer className="site-footer">
         <span>Rory Clegg</span>
         <span>Manchester, UK</span>
-        <span>Professional profile · 2026</span>
+        <span>Professional profile</span>
       </footer>
     </div>
   );
@@ -254,7 +254,7 @@ function ProfilePage({ onNavigate }) {
           </h1>
           <p className="hero-summary">
             Highly accomplished Senior Project Manager and Software Development
-            Manager with 20 years’ experience delivering web, cloud, mobile and
+            Manager with extensive experience delivering web, cloud, mobile and
             desktop applications using Agile methodologies.
           </p>
           <div className="hero-links">
@@ -326,14 +326,14 @@ function CareerPage() {
       <PageIntro
         eyebrow="A career in delivery"
         title="Career"
-        description="A progression through software, technology, project and people leadership — from graduate consultancy to leading global teams and products."
+        description="A progression through software, technology, project and people leadership, with experience leading global teams and delivering complex products."
       />
       <div className="career-list">
         {roles.map((role, index) => (
           <article className="career-entry" key={role.company}>
             <div className="career-meta">
               <span className="career-number">{String(index + 1).padStart(2, "0")}</span>
-              <span>{role.period}</span>
+              <span>{role.category}</span>
             </div>
             <div className="career-detail">
               <p className="eyebrow">{role.descriptor}</p>
@@ -422,7 +422,7 @@ function AboutPage() {
             <div><dt>Nationality</dt><dd>British</dd></div>
             <div><dt>Family</dt><dd>Married</dd></div>
             <div><dt>Driving licence</dt><dd>Full UK licence (clean)</dd></div>
-            <div><dt>Health</dt><dd>Excellent; only two sick days in the last twenty years</dd></div>
+            <div><dt>Health</dt><dd>Excellent</dd></div>
             <div>
               <dt>LinkedIn</dt>
               <dd><a href="https://www.linkedin.com/in/rory-clegg-mba-msc-beng-hons-6a4783b" target="_blank" rel="noreferrer">linkedin.com/in/rory-clegg-mba-msc-beng-hons-6a4783b ↗</a></dd>
