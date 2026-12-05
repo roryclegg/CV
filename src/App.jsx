@@ -10,8 +10,8 @@ const pages = [
 
 const skills = [
   "Customer and stakeholder management, with excellent communication skills",
-  "Strategic product delivery across the full software development life cycle",
-  "Hands-on project, department and people management",
+  "Pragmatic product delivery across the full software development life cycle",
+  "Hands-on project, department and man management. Prince2 Practitioner certified.",
   "Software development, testing leadership and governance",
   "Analysis and resolution of technical and political problems",
   "Project planning, resourcing and delivery coordination",
@@ -19,7 +19,7 @@ const skills = [
 
 const achievements = [
   "Championed and implemented Agile and Lean approaches to reduce costs, improve customer satisfaction and productivity, and accelerate time to market.",
-  "Selected for Bibliotheca's CEO Accelerator Programme, a management fast-track and development programme for a small group of senior managers.",
+  "Selected for Bibliotheca CEO's Accelerator Programme, a management fast-track and development programme for a small group of senior managers.",
   "Reduced staff turnover after taking over the Development and QA department, bringing projects back on schedule and reducing defects.",
   "Led successful integration of teams and product lines across mergers and acquisitions, enhancing the product range while significantly reducing costs.",
   "Consistently delivered a broad portfolio of Agile software projects on time and to budget.",
@@ -37,7 +37,7 @@ const roles = [
       "Software Development & QA Manager",
     ],
     highlights: [
-      "Direct man-management responsibility for 20+ permanent and contract developers, engineers, testers, team leaders, project managers and architects across different countries. Delivered B2B and B2C solutions for Marks and Spencer, BT, NHS, Tesco, Gist, Aldi, Honda, universities, schools and county councils.",
+      "Direct man-management responsibility for 20+ permanent and contract developers, engineers, testers and team leaders across different countries. Delivered B2B and B2C solutions for Marks and Spencer, BT, NHS, Tesco, Gist, Aldi, Honda, universities, schools and county councils.",
       "Qualified Scrum Master, coaching and leading teams to deliver sprints on schedule, on budget and to agreed quality standards.",
       "Led the Product & Technology cost centre and owned the department budget. Managed customer and internal NPD projects across web, cloud, desktop and mobile applications.",
       "Delivered primarily on the Microsoft technology stack, web, iOS and Android, as well as Java, C and C++ applications on Linux.",
@@ -119,9 +119,9 @@ const education = [
     detail: "Distinction · Studied part-time while working full-time.",
   },
   {
-    school: "UMIST / Manchester University",
+    school: "Manchester University / UMIST",
     qualification: "Mechanical Engineering BEng (Hons)",
-    detail: "2:1.",
+    detail: "2:1",
   },
   {
     school: "Calday Grange Grammar School",
@@ -132,10 +132,12 @@ const education = [
 ];
 
 const certifications = [
+  "Meta - Advanced React Developer",
+  "Google AI Professional",
+  "Microsoft Certified Professional / Microsoft Specialist — Programming in HTML5 with JavaScript and CSS3",
   "Professional Scrum Master",
   "PRINCE2 Project Management Foundation & Practitioner",
-  "Microsoft Certified Professional / Microsoft Specialist — Programming in HTML5 with JavaScript and CSS3",
-  "Microsoft Certified Professional — Querying Microsoft SQL Server",
+  "Microsoft Certified Professional — SQL Server",
   "ISTQB / ISQI Certified Software Test Manager — Advanced Level",
   "ISTQB / ISQI Certified Agile Software Tester",
   "ISTQB / ISEB BCS Certified Tester",
@@ -246,15 +248,14 @@ function ProfilePage({ onNavigate }) {
     <>
       <section className="hero">
         <div className="hero-copy">
-          <p className="eyebrow">Senior project & technology leadership</p>
+          <p className="eyebrow">Software Development Team Leader & Project Manager</p>
           <h1>
             Building teams.
             <br />
             Delivering <em>what matters.</em>
           </h1>
           <p className="hero-summary">
-            Highly accomplished Senior Project Manager and Software Development
-            Manager with extensive experience delivering web, cloud, mobile and
+            Highly accomplished Software Development Manager / Team Leader and Project Manager with extensive experience delivering web, cloud, mobile and
             desktop applications using Agile methodologies.
           </p>
           <div className="hero-links">
@@ -329,12 +330,8 @@ function CareerPage() {
         description="A progression through software, technology, project and people leadership, with experience leading global teams and delivering complex products."
       />
       <div className="career-list">
-        {roles.map((role, index) => (
+        {roles.map((role) => (
           <article className="career-entry" key={role.company}>
-            <div className="career-meta">
-              <span className="career-number">{String(index + 1).padStart(2, "0")}</span>
-              <span>{role.category}</span>
-            </div>
             <div className="career-detail">
               <p className="eyebrow">{role.descriptor}</p>
               <h2>{role.company}</h2>
@@ -359,8 +356,24 @@ function QualificationsPage() {
       <PageIntro
         eyebrow="Learning & accreditation"
         title="Qualifications"
-        description="A blend of engineering, manufacturing systems, business leadership and professional certifications."
+        description="A blend of software development, testing, AI, project management and agile certifications."
       />
+      <section className="content-section professional-section">
+        <div className="section-heading">
+          <p className="eyebrow">Professional qualifications</p>
+          <h2>Learning that<br />keeps moving.</h2>
+        </div>
+        <div className="section-body">
+          <ul className="credential-grid">
+            {certifications.map((certification, index) => (
+              <li key={certification}>
+                <span className="list-number">{String(index + 1).padStart(2, "0")}</span>
+                <span>{certification}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
       <section className="content-section qualifications-section">
         <div className="section-heading">
           <p className="eyebrow">Education</p>
@@ -381,22 +394,6 @@ function QualificationsPage() {
               </article>
             ))}
           </div>
-        </div>
-      </section>
-      <section className="content-section professional-section">
-        <div className="section-heading">
-          <p className="eyebrow">Professional qualifications</p>
-          <h2>Learning that<br />keeps moving.</h2>
-        </div>
-        <div className="section-body">
-          <ul className="credential-grid">
-            {certifications.map((certification, index) => (
-              <li key={certification}>
-                <span className="list-number">{String(index + 1).padStart(2, "0")}</span>
-                <span>{certification}</span>
-              </li>
-            ))}
-          </ul>
         </div>
       </section>
     </div>
@@ -422,10 +419,14 @@ function AboutPage() {
             <div><dt>Nationality</dt><dd>British</dd></div>
             <div><dt>Family</dt><dd>Married</dd></div>
             <div><dt>Driving licence</dt><dd>Full UK licence (clean)</dd></div>
-            <div><dt>Health</dt><dd>Excellent</dd></div>
+            <div><dt>Health</dt><dd>Excellent - No sick days since starting at bet365 in 2020</dd></div>
             <div>
               <dt>LinkedIn</dt>
               <dd><a href="https://www.linkedin.com/in/rory-clegg-mba-msc-beng-hons-6a4783b" target="_blank" rel="noreferrer">linkedin.com/in/rory-clegg-mba-msc-beng-hons-6a4783b ↗</a></dd>
+            </div>
+            <div>
+              <dt>GitHub</dt>
+              <dd><a href="https://github.com/roryclegg" target="_blank" rel="noreferrer">github.com/roryclegg ↗</a></dd>
             </div>
           </dl>
         </div>
@@ -438,8 +439,8 @@ function AboutPage() {
         <div className="section-body">
           <ul className="bullet-list interest-list">
             <li>Swimming and jogging, regularly running 10K, half-marathon and marathon races.</li>
-            <li>An avid spectator of Formula One Grand Prix; I also enjoy eating out and spending time with my wife, family and friends.</li>
-            <li>Built and maintained my wife’s business website using HTML5, JavaScript and CSS3 in Visual Studio, tested with Selenium and hosted on Azure. Built with SEO guidelines in mind.</li>
+            <li>I enjoy eating out and spending time with my wife, family and friends.</li>
+            <li>Developed and maintained a responsive React Single Page Application (SPA) for my wife’s beauty business website in VS Code.  Hosted on Cloudflare, and built for SEO and mobile-first optimisation.</li>
             <li>Enjoy experimenting with and reading about different technologies. Currently using a Raspberry Pi while studying for the Linux Foundation Certified System Administrator qualification.</li>
             <li>Member of the British Computer Society Mentoring Network, supporting the professional development of others in the industry.</li>
             <li>Member of uTest Applause, a community of professional software testers conducting functional testing and usability feedback for clients.</li>
