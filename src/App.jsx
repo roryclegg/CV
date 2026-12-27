@@ -181,14 +181,22 @@ function App() {
   useEffect(() => {
     const handlePopState = () => setPage(routeFor(window.location.pathname));
     let previousY = window.scrollY;
+    let ticking = false;
     const handleScroll = () => {
-      const currentY = window.scrollY;
-      if (currentY < 48 || currentY < previousY - 4) {
-        setShowIdentity(true);
-      } else if (currentY > previousY + 4) {
-        setShowIdentity(false);
-      }
-      previousY = currentY;
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(() => {
+        const currentY = window.scrollY;
+        if (currentY < 48) {
+          setShowIdentity(true);
+        } else if (currentY > previousY + 8) {
+          setShowIdentity(false);
+        } else if (currentY < previousY - 16) {
+          setShowIdentity(true);
+        }
+        previousY = currentY;
+        ticking = false;
+      });
     };
     window.addEventListener("popstate", handlePopState);
     window.addEventListener("scroll", handleScroll, { passive: true });
