@@ -10,7 +10,7 @@ const pages = [
 
 const skills = [
   "Customer and stakeholder management, with excellent communication skills",
-  "Pragmatic product delivery across the full software development life cycle",
+  "Pragmatic product delivery across the full software development life cycle, using AI-assisted development",
   "Hands-on project, department and man management. Prince2 Practitioner certified.",
   "Software development, testing leadership and governance",
   "Analysis and resolution of technical and political problems",
@@ -26,6 +26,27 @@ const achievements = [
 ];
 
 const roles = [
+  {
+    company: "Bet365",
+    descriptor: "Sports Betting & Gaming App",
+    department: "Software Development",
+    category: "Engineering leadership",
+    positions: [
+      "Software Development Team Leader",
+    ],
+    highlights: [
+      "Lead a cross-functional engineering team delivering customer-facing web applications using React, backend APIs using Go/Golang, and iOS, Android and React Native mobile applications.",
+      "Own line management, sprint execution and delivery governance while partnering closely with Product, QA and senior stakeholders.",
+      "Day-to-day line management for a team of 12 software engineers, including structured 1:1s, performance reviews, career development plans, hiring and onboarding.",
+      "Build high-trust, high-retention teams through clear management, coaching and individual career planning.",
+      "Own sprint planning, backlog refinement, bug triage, capacity planning and release coordination using Jira.",
+      "Track delivery metrics and KPIs to improve predictability across key product milestones.",
+      "Partner with Product and QA to balance feature delivery with technical debt reduction, risk management, incident management and CI/CD standards.",
+      "Maintain release quality across web and app-store lifecycles.",
+      "Act as a bridge between commercial stakeholders and engineering, managing scope and timeline expectations.",
+      "Drive continuous improvement and pragmatically adopt AI-assisted development workflows to lift team productivity.",
+    ],
+  },
   {
     company: "Bibliotheca (3M)",
     descriptor: "Systems integrator",
@@ -256,7 +277,7 @@ function ProfilePage({ onNavigate }) {
           </h1>
           <p className="hero-summary">
             Highly accomplished Software Development Manager / Team Leader and Project Manager with extensive experience delivering web, cloud, mobile and
-            desktop applications using Agile methodologies.
+            desktop applications using AI-assisted Development and Agile methodologies.
           </p>
           <div className="hero-links">
             <a className="text-link" href="/career" onClick={(event) => onNavigate(event, "career")}>
