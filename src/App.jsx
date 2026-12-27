@@ -180,21 +180,13 @@ function App() {
 
   useEffect(() => {
     const handlePopState = () => setPage(routeFor(window.location.pathname));
-    let previousY = window.scrollY;
     let ticking = false;
     const handleScroll = () => {
       if (ticking) return;
       ticking = true;
       window.requestAnimationFrame(() => {
         const currentY = window.scrollY;
-        if (currentY < 48) {
-          setShowIdentity(true);
-        } else if (currentY > previousY + 8) {
-          setShowIdentity(false);
-        } else if (currentY < previousY - 16) {
-          setShowIdentity(true);
-        }
-        previousY = currentY;
+        setShowIdentity(currentY < 48);
         ticking = false;
       });
     };
