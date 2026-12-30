@@ -9,11 +9,11 @@ const pages = [
 ];
 
 const skills = [
-  "Customer and stakeholder management, with excellent communication skills",
-  "Pragmatic product delivery across the full software development life cycle, using AI-assisted development",
+  "Pragmatic product delivery across the full software development life cycle",
   "Hands-on project, department and man management. Prince2 Practitioner certified.",
+  "Apply AI-enabled tools and workflows to improve delivery, product quality, and team productivity while maintaining clear human oversight.",
+  "Customer and stakeholder management, with excellent communication skills",
   "Software development, testing leadership and governance",
-  "Analysis and resolution of technical and political problems",
   "Project planning, resourcing and delivery coordination",
 ];
 
@@ -35,7 +35,7 @@ const roles = [
       "Software Development Team Leader",
     ],
     highlights: [
-      "Lead a cross-functional engineering team delivering customer-facing web applications using React, backend APIs using Go/Golang, and iOS, Android and React Native mobile applications.",
+      "Lead a cross-functional engineering team delivering customer-facing web applications (React), backend APIs (Go/Golang), iOS and Android apps (Swift, Kotlin, React Native).",
       "Own line management, sprint execution and delivery governance while partnering closely with Product, QA and senior stakeholders.",
       "Day-to-day line management for a team of 12 software engineers, including structured 1:1s, performance reviews, career development plans, hiring and onboarding.",
       "Build high-trust, high-retention teams through clear management, coaching and individual career planning.",
@@ -68,7 +68,6 @@ const roles = [
       "Governed product releases, including beta testing and approvals, and chaired supplier performance reviews using a balanced scorecard.",
       "Delivered internal and external work using Agile, Waterfall and Stage-Gate methodologies to suit customer and project requirements.",
       "Defined and implemented R&D and QA best practice across hardware and software products; owned internal QMS and ISO 9001 R&D processes.",
-      "Promoted continuous improvement and learning, and provided leadership on software, R&D, project management, testing and QA.",
       "Served on the management team responsible for day-to-day company operations, reporting directly to the CTO.",
       "Defined test strategy and led testing at all levels, from unit testing to customer acceptance, using tools including TFS, MTM and Jira. Successfully introduced automated testing to support Agile adoption.",
       "Managed development, integration and testing of card, contactless, chip-and-PIN, e-payment, coin and note solutions in multiple countries for services including council tax and parking.",
@@ -76,7 +75,6 @@ const roles = [
       "Negotiated MSAs, SOWs, SLAs and other contracts with third-party IT services, staffing and software suppliers.",
       "Implemented training in technologies including C# .NET, ASP.NET MVC and SQL Server, supporting technical capability and Microsoft Gold Certified Partner status.",
       "Delivered systems that let council and academic libraries open to the public without on-site staff, automatically controlling and monitoring building access, kiosks, lighting, alarms and public announcements.",
-      "Managed dynamic plans that aligned current and upcoming work with available resource and kept the business regularly informed.",
       "Served on GDPR and QMS steering committees and owned product-quality investigations, ensuring high-priority and recurring issues had clear owners and recovery plans.",
     ],
   },
@@ -269,7 +267,7 @@ function ProfilePage({ onNavigate }) {
     <>
       <section className="hero">
         <div className="hero-copy">
-          <p className="eyebrow">Software Development Team Leader & Project Manager</p>
+          <p className="eyebrow">Software Development Manager / Team Leader & Project Manager</p>
           <h1>
             Building teams.
             <br />
@@ -478,11 +476,14 @@ function ContactPage() {
       <PageIntro
         eyebrow="Start a conversation"
         title="Contact"
-        description="For professional conversations, project opportunities or to connect, please reach out through LinkedIn."
+        description="For professional conversations, project opportunities or to connect, please email me or reach out through LinkedIn."
       />
       <section className="contact-card">
         <p className="eyebrow">Rory Clegg · Manchester</p>
         <h2>Good work starts<br />with a conversation.</h2>
+        <a className="contact-link" href="mailto:rorycelgg@hotmail.com">
+          rorycelgg@hotmail.com
+        </a>
         <a
           className="contact-link"
           href="https://www.linkedin.com/in/rory-clegg-mba-msc-beng-hons-6a4783b"
